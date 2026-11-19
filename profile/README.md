@@ -91,6 +91,7 @@ Ekosistem BeeSa dikelola menggunakan strategi **Federated Multi-Repo (Hub-and-Sp
 | 📱 [**`beesa-pos`**](https://github.com/beesa-os/beesa-pos) | **Flutter (Dart)** | **Aplikasi Kasir Operasional (Android & Windows Desktop).** Menggunakan arsitektur *Single Engine, Pluggable Flavors* (`toko`, `farma`, `resto`) dengan mesin SQLite *offline-sync* dan driver printer thermal ESC/POS. |
 | 💻 [**`beesa-web-console`**](https://github.com/beesa-os/beesa-web-console) | **Next.js & Tailwind CSS** | **Portal Manajemen Backoffice.** Dashboard terpusat untuk pemilik bisnis, staf gudang, supervisor, akuntan, dan HRD dengan navigasi dinamis berbasis hak akses (*RBAC*). |
 | 🚀 [**`beesa-infra`**](https://github.com/beesa-os/beesa-infra) | **Docker Compose, Terraform & Bash** | **DevOps & Cloud Orchestration.** Konfigurasi tumpukan server produksi (Postgres 16 RLS, NATS JetStream, Authentik IdP), Traefik reverse proxy, dan prosedur Disaster Recovery. |
+| 🎨 [**`beesa-design-system`**](https://github.com/beesa-os/beesa-design-system) | **DTCG Tokens + Dart & CSS Adapters** | **Pondasi Desain & Antarmuka Terpadu (BDS v2.0).** Sumber kebenaran desain, token warna WCAG AAA, spesifikasi 65 komponen, pola UX kasir offline, dan adapter native untuk Flutter dan Tailwind CSS v4. |
 
 ---
 
